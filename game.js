@@ -92,6 +92,12 @@ function bindEvents() {
 }
 
 function handleKeyPress(e) {
+    const gameKeys = ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', ' '];
+    
+    if (gameKeys.includes(e.key)) {
+        e.preventDefault();
+    }
+
     if (!isGameRunning || isPaused) return;
 
     switch(e.key) {
