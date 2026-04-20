@@ -14,21 +14,23 @@
                 <canvas id="gameCanvas" width="300" height="600"></canvas>
             </div>
             <div class="game-info">
-                <div class="info-section">
+                <div class="info-section next-section">
                     <h3>下一个</h3>
                     <canvas id="nextCanvas" width="120" height="120"></canvas>
                 </div>
-                <div class="info-section">
-                    <h3>分数</h3>
-                    <div class="score" id="score">0</div>
-                </div>
-                <div class="info-section">
-                    <h3>等级</h3>
-                    <div class="level" id="level">1</div>
-                </div>
-                <div class="info-section">
-                    <h3>行数</h3>
-                    <div class="lines" id="lines">0</div>
+                <div class="info-section stats-section">
+                    <div class="stat-row">
+                        <span class="stat-label">分数</span>
+                        <span class="stat-value" id="score">0</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">等级</span>
+                        <span class="stat-value" id="level">1</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">行数</span>
+                        <span class="stat-value" id="lines">0</span>
+                    </div>
                 </div>
                 <div class="controls">
                     <button id="startBtn">开始游戏</button>
