@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>俄罗斯方块</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>俄罗斯方块</h1>
+        <div class="game-wrapper">
+            <div class="game-board">
+                <canvas id="gameCanvas" width="300" height="600"></canvas>
+            </div>
+            <div class="game-info">
+                <div class="info-section next-section">
+                    <h3>下一个</h3>
+                    <canvas id="nextCanvas" width="120" height="120"></canvas>
+                </div>
+                <div class="info-section stats-section">
+                    <div class="stat-row">
+                        <span class="stat-label">分数</span>
+                        <span class="stat-value" id="score">0</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">等级</span>
+                        <span class="stat-value" id="level">1</span>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">行数</span>
+                        <span class="stat-value" id="lines">0</span>
+                    </div>
+                </div>
+                <div class="controls">
+                    <button id="startBtn">开始游戏</button>
+                    <button id="pauseBtn">暂停</button>
+                    <button id="resetBtn">重新开始</button>
+                </div>
+                <div class="instructions">
+                    <h3>操作说明</h3>
+                    <p>← → 移动方块</p>
+                    <p>↑ 旋转方块</p>
+                    <p>↓ 加速下落</p>
+                    <p>空格键 直接落下</p>
+                </div>
+            </div>
+        </div>
+        <div id="gameOver" class="game-over hidden">
+            <h2>游戏结束</h2>
+            <p>最终分数: <span id="finalScore">0</span></p>
+            <button id="restartBtn">再来一局</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
